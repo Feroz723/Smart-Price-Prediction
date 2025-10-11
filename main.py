@@ -12,6 +12,8 @@ import numpy as np
 from src.train import train_model
 from src.predict import predict_prices
 
+import utils.transport
+import utils.session
 def create_sample_training_data():
     """Create sample training data from sample_test.csv if needed."""
     
